@@ -1,12 +1,14 @@
 # Super Playa
 
-[Play the web demo](https://ordinarykids.github.io/super-playa/)
+[Play Super Playa](https://ordinarykids.github.io/super-playa/)
 
-Mix Honey Brass with five drum loops at 96 BPM. Press **Play**, then drag the records or move the crossfader to blend A and B.
+Blend a chorus with a bank of backbeats. Tap **Play** to try Honey Brass with any of the five built-in beats.
 
-- **Next part** cycles through the full mix, brass, bass and piano.
-- **Main** plays the four-bar loop. **Alt A**, **Alt B** and **Alt C** select shorter sections. Changes land on the next beat during playback.
-- **New beat** cycles through Half Time, Boom Bap, Funk, House and Garage.
-- **Bass ducking** turns down the low end of A when the drums hit.
+1. **Load chorus** puts a file on A. Tap a loop pad to try a section. **Edit loop** lets you set the start, length, source BPM and a label like Chorus.
+2. **Add beats** puts one or more files on B. Tap the beat title to choose, trim or remove a beat. **New beat** cycles through the bank while A keeps playing. Changes land on the next beat.
+3. Set **Tempo** from 70 to 180 BPM with the slider, the number or the plus and minus buttons. Both decks follow that clock. If a loop drifts, correct its source BPM separately.
+4. Drag the records to blend the decks. **Bass ducking** lowers the bass on A when the kick on B hits.
 
-The web demo uses a fixed set of samples. All nine audio files, styles and player code are embedded in `index.html`. Open it in a modern browser to play offline. GitHub Pages serves the root of `main` directly.
+Choose local audio you can use, up to six minutes per file and 12 imported beats. The browser keeps the session on your device. Reloading clears the imports. The player finds loops and lets you mark the chorus by ear. The studio sample includes separate instruments. Imported songs play as supplied.
+
+The entire player, including the demo samples, is embedded in `index.html`. Save the file to play offline. GitHub Pages serves the root of `main`.
